@@ -1,0 +1,80 @@
+<html>
+<head>
+ 
+  <title>Bulk Orders</title>
+  <!-- tailwind cdn -->
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="m-0 bg-[#FFFDE4] pt-[70px] font-[helvetica,sans-serif]">
+
+  <!-- navbar -->
+  <nav class="fixed top-0 left-0 z-[1000] flex h-[70px] w-full items-center justify-between border-b-2 border-gray-500 bg-white px-10">
+    <a href="index.html">
+      <img class="block h-[55px] w-auto" src="img/logo.png" alt="BurgerFarm logo">
+    </a>
+
+    <ul class="m-0 flex list-none items-center gap-10 p-0">
+      <li><a href="Burgerfarms.html" class="text-xl text-[#a52a2a] no-underline hover:underline">Home</a></li>
+      <li><a href="Bulk_order.html" class="text-xl text-[#a52a2a] no-underline hover:underline">Bulk Orders</a></li>
+      <li><a href="Product.html" class="text-xl text-[#a52a2a] no-underline hover:underline">Product</a></li>
+    </ul>
+
+    <button class="cursor-pointer rounded-md border-2 border-[#a52a2a] bg-white px-5 py-2 text-base text-[#a52a2a] hover:bg-[#a52a2a] hover:text-white">
+      Login
+    </button>
+  </nav>
+
+  <!-- details -->
+  <section class="px-4 pt-12">
+    <img class="mx-auto block w-[150px] bg-white" src="img/blogo.jpeg" alt="BurgerFarm">
+
+    <h2 class="mt-4 text-center text-2xl font-bold text-[#ff9100]">
+      Place your bulk order for Business or Parties
+    </h2>
+
+    <p class="mx-auto mt-4 max-w-xl text-center text-xl font-bold leading-[25px]">
+      Please feel free to contact us for details regarding bulk ordering.
+      We would be happy to answer all your queries at<br>
+      <span class="mt-2 inline-block border-b-[5px] border-[#ff9100] pb-2">the earliest</span>
+    </p>
+  </section>
+
+  <!-- form -->
+  <section class="px-4 py-10">
+    <form class="mx-auto w-full max-w-[500px] border-2 border-gray-200 bg-white p-5">
+
+      <div class="py-2.5">
+        <label>Your Name</label><br>
+        <input class="h-10 w-full border border-gray-400 px-2" type="text" required>
+      </div>
+
+      <div class="py-2.5">
+        <label>Your Mobile</label><br>
+        <input class="h-10 w-full border border-gray-400 px-2" type="number" required>
+      </div>
+
+      <div class="py-2.5">
+        <label>Your Email</label><br>
+        <input class="h-10 w-full border border-gray-400 px-2" type="email">
+      </div>
+
+      <div class="py-2.5">
+        <label>Your Location</label><br>
+        <input class="h-10 w-full border border-gray-400 px-2" type="text" required>
+      </div>
+
+      <div class="py-2.5">
+        <label>Bulk Order Detail</label><br>
+        <input class="h-10 w-full border border-gray-400 px-2" type="text">
+
+        <div class="text-center">
+          <input class="mt-5 cursor-pointer bg-[#ff9100] px-6 py-2 text-xl text-white hover:bg-[#a52a2a]" type="submit">
+        </div>
+      </div>
+
+    </form>
+  </section>
+
+</body>
+</html>
